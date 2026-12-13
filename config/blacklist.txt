@@ -5,3 +5,4 @@ bxtv.3a.ink
 http://event.pull.hebtv.com/jishi/cp
 http://event.pull.hebtv.com/live/live101
 http://194.147.100.152
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
