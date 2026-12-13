@@ -51,8 +51,6 @@ https://gh-proxy.org/https://raw.githubusercontent.com/swhtv/1/refs/heads/main/s
 https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u
 http://tvv.tw/github.com/fafa002/yf2025/raw/main/yiyifafa.txt
 https://l.gmbbk.com/upload/39183918.txt
-https://tv123.cc.cd/tv.m3u
-https://cdn.qd.je/live.m3u
 https://gh-proxy.org/https://raw.githubusercontent.com/nianxinmj/nxpz/refs/heads/main/lib/live.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/JE668/get-m3u/main/output/source-m3u.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/sdzb.txt
