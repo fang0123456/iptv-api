@@ -13,22 +13,6 @@ https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 http://mg.cttv.vip/
 https://tv123.cc.cd/tv.m3u
 https://cdn.qd.je/live.m3u
-https://tvv.tw/github.com/alantang1977/X/raw/main/live/live_ipv4.m3u
-https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
-https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
-https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
-https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.txt
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-
-https://live.zbds.top/tv/iptv4.txt
-https://live.zbds.top/tv/iptv4.m3u
-https://live.zbds.top/tv/iptv6.txt
-https://live.zbds.top/tv/iptv6.m3u
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
