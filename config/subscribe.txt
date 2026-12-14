@@ -8,10 +8,7 @@
 https://iptv-org.github.io/iptv/countries/cn.m3u
 # 原始中国频道流清单包含更多中文频道名，作为同项目补充源。
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-# GaryShare 公开 M3U，作为欧美新闻、体育、影视、纪录、少儿频道补充源。
-https://tv.cctv.com/live/
-https://tv123.cc.cd/tv.m3u
-https://cdn.qd.je/live.m3u
+# GaryShare 公开 M3U，作为欧美新闻、体育、影视、纪录、少儿频道补充源
 http://mg.cttv.vip/
 http://8.138.7.223/live.txt
 
