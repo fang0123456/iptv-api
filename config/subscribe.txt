@@ -12,10 +12,8 @@
 # GaryShare 公开 M3U，作为欧美新闻、体育、影视、纪录、少儿频道补充源。
 https://tv123.cc.cd/tv.m3u
 https://cdn.qd.je/live.m3u
-http://mg.cttv.vip/
 http://145.239.65.118:20178/all.m3u
 https://cnb.cool/fgvss/dszb1/-/git/raw/main/zbtv30.txt
-http://8.138.7.223/live.txt
 https://iptv.445569.xyz/live.m3u
 https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u
 https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
